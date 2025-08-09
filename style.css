@@ -1,84 +1,207 @@
-body {
-  font-family: Arial, sans-serif;
-  background-color: #f7f7f7;
+
+
+* {
   margin: 0;
-  padding: 40px 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+/* Header styles */
+.apple-header {
   display: flex;
-  justify-content: center;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 24px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e5e5;
 }
 
-.form-container {
-  background: white;
-  padding: 30px;
-  border-radius: 10px;
-  width: 90%;
-  max-width: 1000px;
-  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+.logo img {
+  height: 20px;
+  width: auto;
+  padding-left: 1050px;
 }
 
-h2 {
-  text-align: center;
-  margin-bottom: 30px;
-  font-size: 24px;
-  color: #333;
-}
-
-form {
-  width: 100%;
-}
-
-.form-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+.nav-links {
+  display: flex;
   gap: 20px;
 }
 
-.form-group {
-  display: flex;
-  flex-direction: column;
-}
-
-label {
-  margin-bottom: 5px;
-  font-weight: bold;
+.nav-links a {
+  text-decoration: none;
+  color: #1d1d1f;
   font-size: 14px;
-  color: #444;
+  transition: color 0.2s ease;
 }
 
-input,
-select {
-  padding: 10px;
-  border: 1px solid #ccc;
-  border-radius: 5px;
-  font-size: 15px;
+.nav-links a:hover {
+  color: #0071e3;
 }
 
-input:focus,
-select:focus {
-  border-color: #007bff;
-  outline: none;
-}
-
-.address {
-  grid-column: span 2;
-}
-
-.file-upload {
-  grid-column: span 2;
-}
-
-.submit-btn {
-  margin-top: 25px;
-  width: 100%;
-  padding: 12px;
-  background-color: #007bff;
+/* Hero section */
+.hero {
+  background-image: url(https://specials-images.forbesimg.com/imageserve/66df66bd6f3f9306ddfa993f/960x0.jpg); /* replace with iPhone 16 image if available */
+  background-size: cover;
+  background-position: center;
   color: white;
-  font-size: 16px;
-  border: none;
-  border-radius: 6px;
-  cursor: pointer;
+  text-align: center;
+  padding: 350px 20px;
+  width: 70%;
+  height: 10;
 }
 
-.submit-btn:hover {
-  background-color: #0056b3;
+.hero h1 {
+  font-size: 48px;
+  font-weight: 600;
+  color: #000000;
 }
+
+.subheading {
+  font-size: 20px;
+  margin-top: 10px;
+  margin-bottom: 30px;
+  color: #000000;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn {
+  padding: 10px 24px;
+  font-size: 16px;
+  border-radius: 20px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.learn-more {
+  background-color: blue;
+  border: 1px solid white;
+  color:white;
+}
+
+.learn-more:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.shop-iphone {
+  background-color: white;
+  color: rgb(16, 0, 0);
+  border: 1px solid white;
+}
+
+.shop-iphone:hover {
+  background-color: #e5e5e5;
+}
+
+.shop-iphone:active {
+  background-color: black;
+  color: white;
+}
+/* 4 images section */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  padding: 60px 20px;
+  background-color: white; 
+}
+
+.product-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.product-card img {
+  width: 100%;
+  /* height: ; */
+  display: block;
+  object-fit: cover;
+}
+
+.product-info {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  background-color: transparent; 
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.product-info h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.product-info p {
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.btn {
+  padding: 8px 16px;
+  font-size: 14px;
+  border-radius: 20px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.learn-more {
+  background: transparent;
+  color: white;
+  border: 1px solid white;
+}
+
+.learn-more:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.buy {
+  background-color: white;
+  color: black;
+  border: 1px solid white;
+}
+
+.buy:hover {
+  background-color: #e5e5e5;
+}
+
+.buy:active {
+  background-color: black;
+  color: white;
+}
+.para1{
+  color: #ffffff;
+}
+.image1{
+  height: 500px;
+}
+.image2{
+  height: 500px;
+}
+.image3{
+  height: 500px;
+}
+.image4{
+  height: 500px;
+  
+}
+
+
+/* Responsive Nahi ha  */
